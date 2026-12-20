@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Poppins", "Segoe UI", Tahoma, sans-serif;
+    color: #1d3557;
+    background: rgb(238, 242, 247);
+}
+
+.header {
+    padding: 72px 24px 64px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(135deg, #1d3557, #457b9d);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: clamp(32px, 6vw, 48px);
+    letter-spacing: 0;
+}
+
+.header p {
+    margin: 14px auto 0;
+    color: #dff6ff;
+    font-size: 15px;
+}
+
+.header hr {
+    width: min(420px, 80%);
+    margin: 26px auto;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.btn-login,
+.btn-signup {
+    display: inline-block;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.btn-login:hover,
+.btn-signup:hover {
+    transform: translateY(-1px);
+}
+
+.btn-login {
+    background: #fff;
+    color: #1d3557;
+}
+
+.btn-login:hover {
+    background: #dff6ff;
+}
+
+.btn-signup {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: transparent;
+    color: #fff;
+}
+
+.btn-signup:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.gioithieu,
+.tinhnang,
+.thongkee,
+.thongbao {
+    width: min(1100px, calc(100% - 48px));
+    margin: 30px auto 0;
+    padding: 30px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(29, 53, 87, 0.09);
+}
+
+.gioithieu h2,
+.tinhnang h2,
+.thongkee h2,
+.thongbao h2 {
+    margin: 0 0 14px;
+    color: #1d3557;
+    font-size: 24px;
+}
+
+.gioithieu p,
+.thongbao p {
+    margin: 0;
+    color: #457b9d;
+    line-height: 1.7;
+}
+
+.feature-box {
+    display: inline-flex;
+    vertical-align: top;
+    flex-direction: column;
+    align-items: center;
+    width: calc(33.333% - 14px);
+    min-height: 190px;
+    margin: 8px 16px 0 0;
+    padding: 24px 18px;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    background: #f8fafc;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-box:nth-of-type(3) {
+    margin-right: 0;
+}
+
+.feature-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(29, 53, 87, 0.1);
+}
+
+.feature-box i {
+    margin-bottom: 12px;
+    color: #4cc9f0;
+    font-size: 30px;
+}
+
+.feature-box h3 {
+    margin: 0 0 8px;
+    color: #1d3557;
+    font-size: 18px;
+}
+
+.feature-box p {
+    margin: 0;
+    color: #457b9d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.stats-row {
+    display: flex;
+    gap: 16px;
+}
+
+.stats-card {
+    flex: 1;
+    padding: 24px;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.stats-card h3 {
+    margin: 0;
+    color: #1d3557;
+    font-size: 32px;
+}
+
+.stats-card p {
+    margin: 8px 0 0;
+    color: #457b9d;
+}
+
+.thongbao {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.thongbao .btn-login,
+.thongbao .btn-signup {
+    margin-top: 18px;
+}
+
+.thongbao .btn-login {
+    background: #1d3557;
+    color: #fff;
+}
+
+.thongbao .btn-login:hover {
+    background: #457b9d;
+}
+
+.thongbao .btn-signup {
+    border-color: #457b9d;
+    color: #457b9d;
+}
+
+.thongbao .btn-signup:hover {
+    background: #eef6fb;
+}
+
+@media (max-width: 760px) {
+    .feature-box {
+        width: calc(50% - 10px);
+        margin-right: 16px;
+    }
+
+    .feature-box:nth-of-type(3) {
+        margin-right: 16px;
+    }
+
+    .feature-box:nth-of-type(even) {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .header {
+        padding: 52px 18px 44px;
+    }
+
+    .gioithieu,
+    .tinhnang,
+    .thongkee,
+    .thongbao {
+        width: calc(100% - 32px);
+        padding: 22px;
+    }
+
+    .feature-box {
+        display: flex;
+        width: 100%;
+        margin: 8px 0 0;
+    }
+
+    .feature-box:nth-of-type(3),
+    .feature-box:nth-of-type(even) {
+        margin-right: 0;
+    }
+
+    .stats-row {
+        flex-direction: column;
+    }
+}

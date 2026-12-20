@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+
+.left{
+    width:200px;
+    height:100vh;
+    color:white;
+    background:#1d3557;
+    position:fixed;
+}
+
+.logo{
+    text-align:center;
+    padding:30px 20px;
+}
+
+.logo h2{
+    font-size:28px;
+}
+
+.logo span{
+    color:#4cc9f0;
+    font-size:18px;
+}
+
+.menu{
+    margin-top:20px;
+}
+
+.menu a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:15px 25px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#457b9d;
+}
+
+.menu .active{
+    background:rgb(116,177,196);
+    color:#1d3557;
+    font-weight:bold;
+}
+
+/* Nội dung */
+
+.right{
+    margin-left:240px;
+    width:100%;
+    padding:30px;
+}
+
+/* Header */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.header h1{
+    color:#1d3557;
+}
+
+.search input{
+    width:280px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+/* Tiêu đề */
+
+.lop{
+    margin-bottom:40px;
+}
+
+.lop h2{
+    color:#1d3557;
+    margin-bottom:20px;
+}
+
+/* Card */
+
+.box{
+    background:white;
+    border-radius:15px;
+    padding:22px;
+    margin-bottom:20px;
+    box-shadow:0 5px 10px rgba(0,0,0,.08);
+}
+
+.box h3{
+    color:#457b9d;
+    margin-bottom:15px;
+}
+
+.box p{
+    margin:10px 0;
+    color:#555;
+    line-height:28px;
+}
+
+/* Hiệu ứng */
+
+.box:hover{
+    transform:translateY(-3px);
+    transition:.3s;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:40px;
+    padding:20px;
+    text-align:center;
+    color:#666;
+}
+
+/* Thanh cuộn */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#457b9d;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#dbe7f3;
+}

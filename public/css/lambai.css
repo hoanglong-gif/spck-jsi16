@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: rgb(238, 242, 247);
+}
+
+
+.container {
+    display: flex;
+}
+
+
+
+.left {
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    background: rgb(29, 53, 87);
+    color: white;
+}
+
+
+.logo {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.logo h2 {
+    font-size: 28px;
+}
+
+.logo span {
+    color: rgb(76, 201, 240);
+    font-size: 18px;
+}
+
+
+.menu {
+    margin-top: 20px;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: .3s;
+}
+
+.menu a:hover {
+    background: rgb(69, 123, 157);
+}
+
+.menu a:nth-child(3) {
+    background: rgb(116, 177, 196);
+    color: rgb(29, 53, 87);
+    font-weight: bold;
+}
+
+
+
+.right {
+    margin-left: 240px;
+    width: 100%;
+    padding: 30px;
+}
+
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.search input {
+    width: 350px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+
+.user img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.heading {
+    margin-top: 35px;
+}
+
+.heading h1 {
+    color: #1d3557;
+    font-size: 35px;
+}
+
+.heading p {
+    margin-top: 10px;
+    color: gray;
+}
+
+
+
+.question-box {
+    margin-top: 30px;
+}
+
+
+
+.question {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, .08);
+}
+
+
+
+.question h3 {
+    color: #1d3557;
+    margin-bottom: 18px;
+}
+
+.question label {
+    display: block;
+    padding: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.question label:hover {
+    background: #eef2f7;
+}
+
+.submit {
+    border: none;
+    background: #1d3557;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: #457b9d;
+}
+
+
+.footer {
+    margin-top: 40px;
+    text-align: center;
+    color: gray;
+    padding: 20px;
+}
+
+/* ket qua bai lam */
+#ketqua {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, .08);
+}
+
+#ketqua h2 {
+    color: #1d3557;
+    margin-bottom: 15px;
+}
+
+#ketqua p {
+    margin: 10px 0;
+}
+
+#ketqua .diem {
+    color: #1d3557;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#ketqua .dung {
+    color: green;
+}
+
+#ketqua .sai {
+    color: #d62828;
+}
+
